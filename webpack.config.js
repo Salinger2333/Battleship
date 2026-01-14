@@ -31,12 +31,14 @@ module.exports = {
     ],
   },
   resolve: {
-    extensions: ['.js', '.json'],
+    extensions: [".js", ".json"],
     alias: {
-      '@': path.resolve(__dirname, 'src/'),
+      "@": path.resolve(__dirname, "src/"),
     },
   },
   devServer: {
     static: "./dist",
+    port: 8080,
+    host: "0.0.0.0",
   },
 };
